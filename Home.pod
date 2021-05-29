@@ -1,0 +1,4 @@
+Welcome to the helthmanagement.py wiki!
+This program takes the details of how much food you have eaten and how much exercise you have done.
+The data  input by the user is stored in a file.
+There is a feature so that you can later read the file later on.
